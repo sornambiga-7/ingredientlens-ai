@@ -1,5 +1,3 @@
-Absolutely. Since this is your **first deployed version**, keep the README professional but not overcomplicated. You can paste this directly into `README.md`.
-
 # IngredientLens AI
 
 ### Understand what's really inside your food.
